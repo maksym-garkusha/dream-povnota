@@ -1,0 +1,77 @@
+{
+  "snapshot": {
+    "id": 19,
+    "generated": "2026-11-30T13:46:59.896423+00:00",
+    "synced": "2026-11-30T13:46:57.656784+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 0,
+    "changed": 5,
+    "rulesChanged": false
+  },
+  "items": [
+    {
+      "snapshot": 19,
+      "code": "200824-495A8DCB",
+      "title": "Капітальний ремонт дороги місцевого значення по вул. Вишнева в селі Мощун Бучанського району, Київської області",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 19,
+      "code": "200824-6113BFCA",
+      "title": "Капітальний ремонт дороги місцевого значення по вул. Садова в селі Мощун Бучанського району, Київської області",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 19,
+      "code": "240125-338F57B1",
+      "title": "«Нове будівництво захисної споруди цивільного захисту на 360 місць Тишківського ліцею з надбудовою їдальні та спортивного залу з допоміжними приміщеннями Тишкі…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [
+        "fresh"
+      ],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 19,
+      "code": "280524-73EFF522",
+      "title": "Нове будівництво протирадіаційного укриття Запорізького академічного ліцею № 46 Запорізької міської ради - м. Запоріжжя, вул. Павлокічкаська, 29",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 19,
+      "code": "180725-FC6D82CA",
+      "title": "Реконструкція тягових підстанцій",
+      "kind": 2,
+      "stageFrom": "appraised",
+      "stageTo": "appraised",
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    }
+  ]
+}

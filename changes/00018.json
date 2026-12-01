@@ -1,0 +1,157 @@
+{
+  "snapshot": {
+    "id": 18,
+    "generated": "2026-11-29T12:00:01.377041+00:00",
+    "synced": "2026-11-29T11:59:58.945024+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 0,
+    "changed": 11,
+    "rulesChanged": false
+  },
+  "items": [
+    {
+      "snapshot": 18,
+      "code": "241024-9CF8402B",
+      "title": "Будівництво магістральних мереж водопостачання та водовідведення по вул. Горіхівській, Заставнянській, Вижницькій Стрийській мікрорайону «Роша» в м. Чернівці (…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "180924-12D1ED52",
+      "title": "Капітальний ремонт водопровідної мережі в селі Софіївка Первомайського району Миколаївської області",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "110923-1A56C91C",
+      "title": "Нове будівництво водопровідної мережі Гаврилівка-Луб'янка-Блиставиця-Буча-Ворзель на території Бучанської територіальної громади Київської області",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "280225-567E4520",
+      "title": "«Нове будівництво захисної споруди цивільного захисту комунального закладу «Ліцей №13» Кам’янської міської ради за адресою: вул. Звенигородська, 42, м. Кам’янс…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "010425-4D88D557",
+      "title": "«Нове будівництво захисної споруди цивільного захисту комунального закладу «Ліцей №7» Кам’янської міської ради за адресою: вул. Ніжинська, 7, м. Кам’янське, Дн…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "210525-C76CAA6B",
+      "title": "Нове будівництво зовнішніх мереж водопостачання та побутової каналізації частини території індустріального парку \"Chortkiv-West\"",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "210224-B6931918",
+      "title": "Нове будівництво Центру громадської безпеки в с. Зимна Вода Львівського району Львівської області (споруди подвійного призначення з приміщенням для укриття нас…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "150125-88C05C92",
+      "title": "Придбання та встановлення когенераційної установки 1,521 МВт для Комунального Підприємства \"Онуфріївка-Теплокомуненерго\"",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "250125-815B4884",
+      "title": "Реконструкція біологічних очисних споруд стічних вод с. Петрівка-Роменська Гадяцького району Полтавської області. Коригування",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "310725-EFB3E2BC",
+      "title": "Реконструкція підвального приміщення нежитлової будівлі (дитячий лікарняний корпус) під споруду подвійного призначення із захисними властивостями протирадіацій…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 18,
+      "code": "200125-47747341",
+      "title": "Реконструкція по об'єкту: \"Заміна каналізаційного колектора у парку \"Скнилівський\", м. Львів\" (коригування)",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    }
+  ]
+}

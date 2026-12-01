@@ -1,5 +1,65 @@
 [
   {
+    "id": 19,
+    "generated": "2026-11-30T13:46:59.896423+00:00",
+    "synced": "2026-11-30T13:46:57.656784+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 0,
+    "changed": 5,
+    "rulesChanged": false
+  },
+  {
+    "id": 18,
+    "generated": "2026-11-29T12:00:01.377041+00:00",
+    "synced": "2026-11-29T11:59:58.945024+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 0,
+    "changed": 11,
+    "rulesChanged": false
+  },
+  {
+    "id": 17,
+    "generated": "2026-11-28T11:51:40.924035+00:00",
+    "synced": "2026-11-28T11:51:38.885823+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 4,
+    "changed": 7,
+    "rulesChanged": false
+  },
+  {
+    "id": 16,
+    "generated": "2026-11-27T12:27:43.465287+00:00",
+    "synced": "2026-11-27T12:27:41.006244+00:00",
+    "open": 14607,
+    "added": 0,
+    "removed": 3,
+    "changed": 7,
+    "rulesChanged": false
+  },
+  {
+    "id": 15,
+    "generated": "2026-11-26T12:40:56.123078+00:00",
+    "synced": "2026-11-26T12:40:53.088314+00:00",
+    "open": 14610,
+    "added": 0,
+    "removed": 0,
+    "changed": 6,
+    "rulesChanged": false
+  },
+  {
+    "id": 14,
+    "generated": "2026-11-25T13:00:47.289857+00:00",
+    "synced": "2026-11-25T13:00:44.126929+00:00",
+    "open": 14610,
+    "added": 1,
+    "removed": 0,
+    "changed": 11,
+    "rulesChanged": false
+  },
+  {
     "id": 13,
     "generated": "2026-11-24T13:47:34.5319+00:00",
     "synced": "2026-11-24T13:47:32.011072+00:00",

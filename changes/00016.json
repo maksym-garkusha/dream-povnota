@@ -1,0 +1,140 @@
+{
+  "snapshot": {
+    "id": 16,
+    "generated": "2026-11-27T12:27:43.465287+00:00",
+    "synced": "2026-11-27T12:27:41.006244+00:00",
+    "open": 14607,
+    "added": 0,
+    "removed": 3,
+    "changed": 7,
+    "rulesChanged": false
+  },
+  "items": [
+    {
+      "snapshot": 16,
+      "code": "190625-EB3EF430",
+      "title": "Броньований мікроавтобус",
+      "kind": 1,
+      "stageFrom": "impl",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "030225-0979A083",
+      "title": "\"Капітальний ремонт даху Курманівського сільського будинку культури - філії КЗ \"Недригайлівський центр культури і дозвілля Недригайлівської селищної ради Сумсь…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [
+        "fresh"
+      ],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "110424-0BB474E6",
+      "title": "«Капітальний ремонт підвальних приміщень з пристосуванням їх як найпростіше укриття в Ворожбянському ліцеї (опорному закладі) Ворожбянської міської ради Сумськ…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "240424-61EB2CD3",
+      "title": "Капітальний ремонт фасаду в КУ \"Жеребківський ліцей Ананьївської міської ради\"",
+      "kind": 2,
+      "stageFrom": "idea",
+      "stageTo": "impl",
+      "nowFilled": [
+        "duration",
+        "purpose",
+        "cost"
+      ],
+      "noLongerFilled": [],
+      "newlyApplicable": [
+        "duration",
+        "purpose",
+        "cost"
+      ]
+    },
+    {
+      "snapshot": 16,
+      "code": "240224-FEF26BCC",
+      "title": "Капітальний ремонт фільтрів 1961 року будівництва на Кайдацькій насосно-фільтрувальній станції у м. Дніпро",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "190625-402033CE",
+      "title": "Пожежна машина KARBA",
+      "kind": 1,
+      "stageFrom": "impl",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "190625-871AD8F8",
+      "title": "Придбання колісного повноповоротного екскаватору JCB JS175W(або аналог)",
+      "kind": 1,
+      "stageFrom": "impl",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "220125-A2C34C08",
+      "title": "Приєднання до електричних мереж електроустановок (капітальний ремонт) водоочисних споруд КП \"КРЕМЕНЧУКВОДОКАНАЛ\" по вул. Великий Шлях, 205, с. Вільна Терешківк…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "040225-5FBF801A",
+      "title": "\"Реконструкція будівлі сільського клубу, для розміщення внутрішнього переміщених осіб, по вулиці Українська, 4, с.Черешенька, Вижницького р-ну, Чернівецької об…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 16,
+      "code": "170125-8D0FA336",
+      "title": "\"Реконструкція очисних споруд потужністю 65 м.куб/добу в сел.Онуфріївка Кіровоградської області. Коригування\"",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    }
+  ]
+}

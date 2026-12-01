@@ -1,0 +1,90 @@
+{
+  "snapshot": {
+    "id": 15,
+    "generated": "2026-11-26T12:40:56.123078+00:00",
+    "synced": "2026-11-26T12:40:53.088314+00:00",
+    "open": 14610,
+    "added": 0,
+    "removed": 0,
+    "changed": 6,
+    "rulesChanged": false
+  },
+  "items": [
+    {
+      "snapshot": 15,
+      "code": "010925-1FEBF56A",
+      "title": "Капітальний ремонт з облаштування захисної споруди цивільного захисту (ПРУ № 61168), що розташована в підвальному приміщенні громадського будинку за адресою: т…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 15,
+      "code": "150125-1478594C",
+      "title": "Нове будівництво карт мулових майданчиків очисних споруд",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 15,
+      "code": "020525-2CD689F7",
+      "title": "Реконструкція cистеми теплопостачання середньої загальноосвітньої школи №67 із застосуванням альтернативних видів палива та влаштування спортивних об'єктів на…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 15,
+      "code": "220124-F9BE0EA2",
+      "title": "Реконструкція водопровідної насосної станції “Бобровиця” КП «Чернігівводоканал», розташованої на землях Киселівської територіальної громади Чернігівського райо…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 15,
+      "code": "100624-36528A82",
+      "title": "Реконструкція системи водопостачання з улаштуванням артезіанської свердловини, водонапірних башт та бювету в селі Новопетрівка Баштанського району Миколаївсько…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 15,
+      "code": "060725-71810760",
+      "title": "Створення навчально-практичного центру в рамках реалізації публічного інвестиційного проєкту \"Модернізація майстерень і лабораторій закладів професійної та фах…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    }
+  ]
+}

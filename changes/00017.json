@@ -1,0 +1,149 @@
+{
+  "snapshot": {
+    "id": 17,
+    "generated": "2026-11-28T11:51:40.924035+00:00",
+    "synced": "2026-11-28T11:51:38.885823+00:00",
+    "open": 14603,
+    "added": 0,
+    "removed": 4,
+    "changed": 7,
+    "rulesChanged": false
+  },
+  "items": [
+    {
+      "snapshot": 17,
+      "code": "110923-1F019AB5",
+      "title": "«Будівництво центру надання адміністративних послуг Гатненської сільської ради на вул. Київська, 138 в с. Гатне Фастівського району Київської області\"",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "021224-E5BDB675",
+      "title": "\"Капітальний ремонт з термомодернізацією будівлі Пульмівського ліцею Шацької селищної ради Волинської області в с.Пульмо, вул. Незалежності, 167, Ковельського…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "250424-F281E848",
+      "title": "Капремонт будівлі ДНЗ № 35 «Лелека» , м. Дружківка",
+      "kind": 1,
+      "stageFrom": "idea",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "250424-6965CF3C",
+      "title": "Капремонт будівлі ЗОШ №12 м.Дружківка",
+      "kind": 1,
+      "stageFrom": "idea",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "300524-2C8A71E7",
+      "title": "Капремонт нежитлового приміщення ДНЗ №23 \"Чебурашка\" під споруду подвійного призначення з властивостями протирадіаційного укриття м. Дружківка",
+      "kind": 1,
+      "stageFrom": "idea",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "300524-957C02B1",
+      "title": "Капремонт нежитлового приміщення під споруду подвійного призначення з властивостями протирадіаційного укриття ЗОШ №17 м. Дружківка",
+      "kind": 1,
+      "stageFrom": "idea",
+      "stageTo": null,
+      "nowFilled": [],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "240424-82F1D577",
+      "title": "Нове будівництво протирадіаційного укриття на території Балабинської гімназії «Престиж» за адресою: вул. Престижна, буд. 2-а, смт Балабине, Запорізький район,…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "210324-FE0DDA02",
+      "title": "Проведення заходів з енергозбереження (капітальний ремонт) Кутського ліцею Кутської селищної ради",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [
+        "fresh"
+      ],
+      "noLongerFilled": [],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "220125-606C13AF",
+      "title": "Реконструкція існуючої станції водопідготовки №100343 із застосуванням новітніх технологій та встановлення обладнання з доочистки та знезалізнення питної води…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "081124-6C761EF4",
+      "title": "Реконструкція КНП \"Коростенська ЦМЛ КМР\" з будівництвом хірургічного корпусу",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    },
+    {
+      "snapshot": 17,
+      "code": "300925-092F04D9",
+      "title": "Реконструкція системи електропостачання та теплопостачання із встановленням резервних джерел живлення на території очисних споруд ЛМКП «Львівводоканал» по вул.…",
+      "kind": 2,
+      "stageFrom": "impl",
+      "stageTo": "impl",
+      "nowFilled": [],
+      "noLongerFilled": [
+        "fresh"
+      ],
+      "newlyApplicable": []
+    }
+  ]
+}
