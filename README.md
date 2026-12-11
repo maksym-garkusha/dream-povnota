@@ -195,7 +195,7 @@ flowchart LR
   DREAM[(Публічний API DREAM)] -- щоденна синхронізація --> GA[GitHub Actions: site.yml]
   GA -- data.json --> Pages[GitHub Pages]
   Pages -- умовний GET щогодини --> Web[Веб-сервіс на Render]
-  Web -- знімки змін --> PG[(PostgreSQL на Render)]
+  Web -- знімки змін --> PG[(PostgreSQL у Neon)]
   User((Користувач)) --> Web
   User --> Pages
   Web -- одна картка на запит --> DREAM
@@ -424,7 +424,7 @@ gh attestation verify zriz-37641918-2026-11-23.pdf -R maksym-garkusha/dream-povn
 
 ### Розгортання і обмеження безкоштовного тарифу
 
-`render.yaml` це Blueprint Render: безкоштовний веб-сервіс з Docker-образу і безкоштовна PostgreSQL 18 у Франкфурті. `DATABASE_URL` Render підставляє з керованої бази сам, тож у репозиторії, CI і налаштуваннях Actions секретів немає. Крім неї, сервіс читає `DATA_URL`, адресу `data.json`, а для бота `TELEGRAM_BOT_TOKEN`, який вписується вручну в налаштуваннях Render, і за потреби `TELEGRAM_WEBHOOK_SECRET` та `TELEGRAM_WEBHOOK_URL`. Нову версію зараз розгортають вручну з панелі Render або через його API: застосунок Render ще не підключено до репозиторію, тому `autoDeployTrigger: commit` у Blueprint почне працювати після підключення. Docker-образ збирається в CI на кожен пуш, тож зламаний Dockerfile видно ще до розгортання. Базові образи .NET закріплено за digest, і переписаний тег у реєстрі збірку не змінить; новий digest щотижня пропонує Dependabot.
+`render.yaml` це Blueprint Render: безкоштовний веб-сервіс з Docker-образу у Франкфурті. База історії це безкоштовна PostgreSQL 18 у Neon, теж у Франкфурті: безкоштовна база Render живе лише 30 днів. `DATABASE_URL` вписується вручну в налаштуваннях Render, тож у репозиторії, CI і налаштуваннях Actions секретів немає. Крім неї, сервіс читає `DATA_URL`, адресу `data.json`, а для бота `TELEGRAM_BOT_TOKEN`, який вписується вручну в налаштуваннях Render, і за потреби `TELEGRAM_WEBHOOK_SECRET` та `TELEGRAM_WEBHOOK_URL`. Нову версію зараз розгортають вручну з панелі Render або через його API: застосунок Render ще не підключено до репозиторію, тому `autoDeployTrigger: commit` у Blueprint почне працювати після підключення. Docker-образ збирається в CI на кожен пуш, тож зламаний Dockerfile видно ще до розгортання. Базові образи .NET закріплено за digest, і переписаний тег у реєстрі збірку не змінить; новий digest щотижня пропонує Dependabot.
 
 Обмеження безкоштовного тарифу за документацією Render станом на листопад 2026 року:
 
